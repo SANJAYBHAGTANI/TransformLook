@@ -1,0 +1,247 @@
+.testimonialSection {
+  width: 94%;
+  max-width: 1280px;
+  margin: 6px auto;
+  padding: 16px 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+.testimonialHeader {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.testimonialLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #e1306c;
+  margin-bottom: 6px;
+  margin-top: -10px;
+}
+
+.testimonialHeading {
+  margin: -6px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #1d192b;
+  line-height: 1.25;
+}
+
+.testimonialDivider {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #e87a9d;
+  letter-spacing: 3px;
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.reviewCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 16px;
+  background: #ffffff;
+  border: 1px solid #f0ecf3;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  position: relative;
+  box-sizing: border-box;
+}
+
+.quoteBadge {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fdebf1;
+  color: #e1306c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  padding-top: 6px;
+  box-sizing: border-box;
+}
+
+.reviewBody {
+  flex: 1;
+  min-width: 0;
+  padding-right: 46px;
+}
+
+.reviewText {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #4a4558;
+}
+
+.clientName {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1f1b2e;
+  margin-bottom: 5px;
+}
+
+.starRating {
+  font-size: 13px;
+  color: #f59e0b;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.clientAvatar {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 1080px and below: slightly tighter grid and card spacing */
+@media (max-width: 1080px) {
+  .testimonialSection {
+    width: 95%;
+  }
+
+  .testimonialGrid {
+    gap: 14px;
+  }
+
+  .reviewCard {
+    padding: 16px 14px;
+    gap: 10px;
+  }
+
+  .reviewBody {
+    padding-right: 42px;
+  }
+
+  .clientAvatar {
+    right: 14px;
+    bottom: 14px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* 768px and below: single-column comfortable tablet stack */
+@media (max-width: 768px) {
+  .testimonialSection {
+    width: 94%;
+    padding: 12px 0;
+  }
+
+  .testimonialHeader {
+    margin-bottom: 20px;
+  }
+
+  .testimonialHeading {
+    margin: 0;
+    font-size: 24px;
+  }
+
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .reviewCard {
+    padding: 16px;
+  }
+
+  .reviewBody {
+    padding-right: 52px;
+  }
+
+  .clientAvatar {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* 420px and below: compact mobile cards */
+@media (max-width: 420px) {
+  .testimonialSection {
+    width: 94%;
+    padding: 10px 0;
+  }
+
+  .testimonialHeader {
+    margin-bottom: 16px;
+  }
+
+  .testimonialLabel {
+    margin-top: 0;
+    font-size: 10.5px;
+  }
+
+  .testimonialHeading {
+    font-size: 20px;
+  }
+
+  .testimonialDivider {
+    margin-top: 6px;
+    font-size: 11px;
+  }
+
+  .testimonialGrid {
+    gap: 12px;
+  }
+
+  .reviewCard {
+    padding: 14px 12px;
+    gap: 10px;
+    border-radius: 12px;
+  }
+
+  .quoteBadge {
+    width: 30px;
+    height: 30px;
+    font-size: 17px;
+    padding-top: 5px;
+  }
+
+  .reviewBody {
+    padding-right: 44px;
+  }
+
+  .reviewText {
+    margin-bottom: 8px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .clientName {
+    font-size: 11.5px;
+    margin-bottom: 4px;
+  }
+
+  .starRating {
+    font-size: 12px;
+  }
+
+  .clientAvatar {
+    right: 12px;
+    bottom: 12px;
+    width: 38px;
+    height: 38px;
+  }
+}

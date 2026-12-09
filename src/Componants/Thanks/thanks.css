@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+.thankingPage--hidden {
+  display: none !important;
+}
+
+.thankingPage {
+  display: none;
+  align-items: center;
+  max-width: 950px;
+  min-height: 400px;
+  margin: 100px auto 0;
+  background: linear-gradient(135deg, #fff9fa 0%, #ffffff 100%);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(219, 112, 147, 0.15);
+  border: 1px solid #fce4ec;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+.thankingPage.activeThanks {
+  display: flex;
+}
+
+.poseImage {
+  flex: 1;
+  height: 480px;
+  position: relative;
+  overflow: hidden;
+}
+
+.poseImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.6s ease;
+}
+
+.thankingPage:hover .poseImage img {
+  transform: scale(1.04);
+}
+
+.ThanksLabel {
+  flex: 1.2;
+  padding: 40px 50px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.animationLogo {
+  height: 150px;
+  width: 250px;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ThanksHeading {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #2c1e22;
+  margin: 10px 0;
+  line-height: 1.2;
+}
+
+.SubHeading {
+  color: #6e5d62;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 360px;
+  margin: 8px auto 28px;
+}
+
+.thanksLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #e57399 0%, #c2185b 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(194, 24, 91, 0.25);
+  transition: all 0.3s ease;
+}
+
+.thanksLink:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(194, 24, 91, 0.35);
+  background: linear-gradient(135deg, #ec407a 0%, #ad1457 100%);
+}
+
+/* 1080px and below: balanced proportions for smaller laptop/tablet landscape */
+@media (max-width: 1080px) {
+  .thankingPage {
+    width: 94%;
+    margin: 90px auto 24px;
+  }
+
+  .poseImage {
+    height: 430px;
+  }
+
+  .ThanksLabel {
+    padding: 32px 32px;
+  }
+
+  .animationLogo {
+    height: 130px;
+    width: 220px;
+  }
+
+  .ThanksHeading {
+    font-size: 1.75rem;
+  }
+}
+
+/* 768px and below: stacked tablet layout */
+@media (max-width: 768px) {
+  .thankingPage {
+    width: 92%;
+    margin: 80px auto 24px;
+    min-height: auto;
+    border-radius: 20px;
+  }
+
+  .thankingPage.activeThanks {
+    flex-direction: column;
+  }
+
+  .poseImage {
+    width: 100%;
+    flex: none;
+    height: 290px;
+  }
+
+  .ThanksLabel {
+    width: 100%;
+    flex: none;
+    padding: 28px 24px;
+  }
+
+  .animationLogo {
+    height: 120px;
+    width: 200px;
+  }
+
+  .ThanksHeading {
+    font-size: 1.6rem;
+  }
+
+  .SubHeading {
+    font-size: 0.9rem;
+    margin: 8px auto 22px;
+  }
+}
+
+/* 420px and below: compact mobile layout */
+@media (max-width: 420px) {
+  .thankingPage {
+    width: 94%;
+    margin: 120px auto 20px;
+    border-radius: 16px;
+  }
+
+  .poseImage {
+    height: 440px;
+  }
+
+  .ThanksLabel {
+    padding: 22px 16px;
+  }
+
+  .animationLogo {
+    height: 95px;
+    width: 160px;
+    margin-bottom: 6px;
+  }
+
+  .ThanksHeading {
+    font-size: 1.35rem;
+    margin: 8px 0;
+  }
+
+  .SubHeading {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    max-width: 100%;
+    margin: 6px auto 18px;
+  }
+
+  .thanksLink {
+    padding: 10px 22px;
+    font-size: 0.85rem;
+  }
+}

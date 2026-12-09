@@ -1,0 +1,373 @@
+.loginPnnel {
+  min-height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(
+      rgba(35, 15, 25, 0.25),
+      rgba(35, 15, 25, 0.25)
+    ),
+    url('../../../images/BackGround-LogIn.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 105px 16px 20px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.authWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+.sideButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 105px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.sideTab {
+  border: none;
+  outline: none;
+  background: rgba(230, 92, 138, 0.85);
+  backdrop-filter: blur(4px);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 11px 14px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 25px 0 0 25px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.sideTab:hover {
+  background: #e65c8a;
+}
+
+.sideTab:focus,
+.sideTab:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.sideTab.activeTab {
+  background: #ffffff;
+  color: #d94878;
+  box-shadow: -4px 4px 12px rgba(217, 72, 120, 0.2);
+}
+
+/* Fixed height so switching between 2 and 3 inputs never shifts layout */
+.authCard {
+  flex: 1;
+  max-width: 380px;
+  height: 410px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px 32px 18px;
+  box-shadow: 0 15px 40px rgba(45, 12, 28, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.cardTopSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatarCircle {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  min-height: 54px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f27aa3, #d94878);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(217, 72, 120, 0.3);
+  margin-bottom: 8px;
+}
+
+.avatarCircle svg {
+  width: 26px;
+  height: 26px;
+}
+
+.authTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #d94878;
+  letter-spacing: 0.8px;
+}
+
+.authForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  margin: auto 0;
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  border-bottom: 1.5px solid #f0d6e0;
+  padding-bottom: 6px;
+  transition: border-color 0.25s ease;
+}
+
+.inputGroup:focus-within {
+  border-bottom-color: #e65c8a;
+}
+
+.inputIcon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  border-radius: 50%;
+  background: #e65c8a;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.inputIcon svg {
+  width: 11px;
+  height: 11px;
+}
+
+.inputGroup input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: #333333;
+  background: transparent;
+}
+
+.inputGroup input::placeholder {
+  color: #a3a3a3;
+}
+
+.formFooterRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.forgotLink {
+  font-size: 11.5px;
+  color: #e65c8a;
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  color: #c23664;
+  text-decoration: underline;
+}
+
+.submitBtn {
+  background: linear-gradient(135deg, #f27aa3, #d94878);
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 26px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(217, 72, 120, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submitBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 7px 16px rgba(217, 72, 120, 0.4);
+}
+
+.socialLoginSection {
+  width: 100%;
+  border-top: 1px solid #f7e6ed;
+  padding-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+}
+
+.socialText {
+  color: #555555;
+  font-weight: 600;
+}
+
+.socialBtn {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #333333;
+  cursor: pointer;
+  padding: 0;
+}
+
+.googleBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f5f5f5;
+  color: #db4437;
+  font-weight: 800;
+  font-size: 11px;
+  border: 1px solid #e0e0e0;
+}
+
+.fbBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #1877f2;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 11px;
+}
+
+/* 1080px and below: balanced top padding and centered wrapper */
+@media (max-width: 1080px) {
+  .loginPnnel {
+    padding: 96px 16px 24px;
+  }
+
+  .authWrapper {
+    max-width: 490px;
+  }
+}
+
+/* 768px and below: clean tablet spacing */
+@media (max-width: 768px) {
+  .loginPnnel {
+    padding: 84px 16px 24px;
+  }
+
+  .authWrapper {
+    max-width: 470px;
+  }
+
+  .sideButtons {
+    width: 98px;
+  }
+
+  .authCard {
+    max-width: 365px;
+    padding: 22px 26px 16px;
+  }
+}
+
+/* 420px and below: stacked top tabs and compact mobile card */
+@media (max-width: 420px) {
+  .loginPnnel {
+    padding: 72px 12px 20px;
+  }
+
+  .authWrapper {
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  .sideButtons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .sideTab {
+    flex: 1;
+    max-width: 150px;
+    border-radius: 16px 16px 0 0;
+    padding: 8px 14px;
+    font-size: 11px;
+  }
+
+  .sideTab.activeTab {
+    box-shadow: 0 -2px 10px rgba(217, 72, 120, 0.16);
+  }
+
+  .authCard {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 380px;
+    padding: 20px 18px 16px;
+    gap: 14px;
+  }
+
+  .avatarCircle {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+  }
+
+  .avatarCircle svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .authTitle {
+    font-size: 16px;
+  }
+
+  .authForm {
+    gap: 12px;
+  }
+
+  .formFooterRow {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .submitBtn {
+    padding: 8px 20px;
+    font-size: 11.5px;
+  }
+
+  .socialLoginSection {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 10px;
+    font-size: 11px;
+  }
+}

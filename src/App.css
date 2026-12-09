@@ -1,0 +1,27 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-y: auto;
+}
+.hideAllSections {
+  display: none;
+}
+
+.showAllSections {
+  display: block;
+}
+.hideAllSections {
+  display: none !important;
+}
+
+.showAllSections {
+  display: block;
+}

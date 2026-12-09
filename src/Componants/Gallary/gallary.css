@@ -1,0 +1,199 @@
+.gallerySection {
+  width: 94%;
+  max-width: 1280px;
+  margin: 32px auto;
+  padding: 12px 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+.galleryTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.galleryLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #e1306c;
+  margin-bottom: 6px;
+}
+
+.galleryHeading {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: #1f1b2e;
+  line-height: 1.2;
+}
+
+.galleryDivider {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #e87a9d;
+  letter-spacing: 3px;
+}
+
+.viewGalleryBtn {
+  background: linear-gradient(90deg, #e72c6b, #f0467e);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 18px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.galleryRowWrapper {
+  position: relative;
+}
+
+.slideArrow {
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #ece8f0;
+  background: #ffffff;
+  color: #4a4458;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 2;
+}
+
+.galleryGridRow {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.galleryCard {
+  aspect-ratio: 1 / 1.05;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f8f5f7;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.galleryCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* 1080px and below: 4-column grid with balanced arrow offset */
+@media (max-width: 1080px) {
+  .gallerySection {
+    width: 95%;
+    margin: 28px auto;
+  }
+
+  .galleryGridRow {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .slideArrow {
+    left: -8px;
+  }
+}
+
+/* 768px and below: 3-column tablet grid */
+@media (max-width: 768px) {
+  .gallerySection {
+    width: 94%;
+    margin: 24px auto;
+    padding: 10px 0;
+  }
+
+  .galleryTop {
+    margin-bottom: 18px;
+    gap: 12px;
+  }
+
+  .galleryHeading {
+    font-size: 24px;
+  }
+
+  .galleryGridRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .galleryCard {
+    border-radius: 12px;
+  }
+
+  .slideArrow {
+    left: 4px;
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+}
+
+/* 420px and below: stacked header and 2-column mobile gallery */
+@media (max-width: 420px) {
+  .gallerySection {
+    width: 94%;
+    margin: 20px auto;
+    padding: 8px 0;
+  }
+
+  .galleryTop {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .galleryLabel {
+    font-size: 10.5px;
+    margin-bottom: 4px;
+  }
+
+  .galleryHeading {
+    font-size: 20px;
+  }
+
+  .galleryDivider {
+    margin-top: 4px;
+    font-size: 11px;
+  }
+
+  .viewGalleryBtn {
+    padding: 9px 15px;
+    font-size: 10.5px;
+  }
+
+  .galleryGridRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .galleryCard {
+    border-radius: 10px;
+  }
+
+  .slideArrow {
+    left: 4px;
+    width: 26px;
+    height: 26px;
+    font-size: 15px;
+  }
+}

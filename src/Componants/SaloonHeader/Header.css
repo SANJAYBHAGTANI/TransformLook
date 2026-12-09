@@ -1,0 +1,327 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.headerArea {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10005;
+  height: 90px;
+  width: 100%;
+  /* padding: 10px 3%; */
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  background: #ffffff;
+  border: none;
+  border-bottom: 1px solid #eeeeee;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.logoPannel {
+  height: 90px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.salooonLogo {
+  width: 100%;
+  height: 70px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  transform: none;
+}
+
+.linkPannel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 1.8vw, 30px);
+}
+
+.linkPannel .navLink {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 6px;
+  line-height: 1.2;
+  font-size: 1rem;
+  color: #db0000;
+  white-space: nowrap;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.linkPannel .navLink::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background-color: #e74779;
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.linkPannel .navLink:hover,
+.linkPannel .navLink.active {
+  color: #e74779;
+}
+
+.linkPannel .navLink.active::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.linkPannel .navLink:active {
+  transform: scale(0.96);
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.callLogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #fff0f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.callLogo p {
+  font-size: 22px;
+  margin: 0;
+}
+
+.callText {
+  white-space: nowrap;
+}
+
+.callText p:first-child {
+  font-size: 13px;
+  color: #777;
+  margin: 0 0 5px;
+}
+
+.callText p:last-child {
+  font-size: 15px;
+  font-weight: 700;
+  color: #222;
+  margin: 0;
+}
+
+.Appointment {
+  min-width: 195px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f05285, #d92f70);
+  border-radius: 6px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.Appointment:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(217, 47, 112, 0.2);
+}
+
+.Appointment h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  white-space: nowrap;
+  margin: 0;
+}
+
+@media (max-width: 1350px) {
+  .headerArea {
+    gap: 15px;
+  }
+
+  .logoPannel {
+    width: 185px;
+    margin-top: -10px;
+  }
+
+  .linkPannel {
+    gap: 17px;
+  }
+
+  .linkPannel .navLink {
+    font-size: 1.29rem;
+    margin-top: 5px;
+  }
+
+  .Appointment {
+    min-width: 165px;
+    padding: 14px 10px;
+  }
+
+  .Appointment h3 {
+    font-size: 11px;
+  }
+}
+
+/* 1080px and below: two-row clean header with nav links below */
+@media (max-width: 1080px) {
+  .headerArea {
+    height: auto;
+    min-height: 90px;
+    padding: 10px 3%;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+  }
+
+  .logoPannel {
+    width: 165px;
+    height: 64px;
+    margin-top: 0;
+  }
+
+  .salooonLogo {
+    height: 56px;
+  }
+
+  .contact {
+    margin-left: auto;
+    gap: 10px;
+  }
+
+  .callLogo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .callLogo p {
+    font-size: 19px;
+  }
+
+  .Appointment {
+    min-width: 160px;
+    padding: 12px 14px;
+  }
+
+  .linkPannel {
+    order: 4;
+    flex-basis: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px 20px;
+    padding: 8px 0 4px;
+  }
+
+  .linkPannel .navLink {
+    font-size: 1rem;
+    margin-top: 0;
+  }
+}
+
+/* 768px and below: tablet header layout */
+@media (max-width: 768px) {
+  .headerArea {
+    padding: 8px 4%;
+    gap: 8px 12px;
+  }
+
+  .logoPannel {
+    width: 150px;
+    height: 58px;
+  }
+
+  .salooonLogo {
+    height: 50px;
+  }
+
+  .callText p:first-child {
+    font-size: 11.5px;
+    margin-bottom: 2px;
+  }
+
+  .callText p:last-child {
+    font-size: 13.5px;
+  }
+
+  .Appointment {
+    min-width: 145px;
+    padding: 11px 12px;
+  }
+
+  .Appointment h3 {
+    font-size: 10.5px;
+  }
+
+  .linkPannel {
+    gap: 10px 16px;
+    padding: 6px 0 2px;
+  }
+
+  .linkPannel .navLink {
+    font-size: 0.92rem;
+  }
+}
+
+/* 420px and below: compact mobile header */
+@media (max-width: 420px) {
+  .headerArea {
+    padding: 8px 3.5%;
+    gap: 8px;
+  }
+
+  .logoPannel {
+    width: 125px;
+    height: 48px;
+  }
+
+  .salooonLogo {
+    height: 42px;
+  }
+
+  .contact {
+    display: none;
+  }
+
+  .Appointment {
+    margin-left: auto;
+    min-width: auto;
+    padding: 10px 11px;
+    border-radius: 5px;
+  }
+
+  .Appointment h3 {
+    font-size: 9.5px;
+    letter-spacing: 0.3px;
+  }
+
+  .linkPannel {
+    gap: 8px 12px;
+    padding: 6px 0 0;
+  }
+
+  .linkPannel .navLink {
+    font-size: 12.5px;
+    padding-bottom: 4px;
+  }
+}
