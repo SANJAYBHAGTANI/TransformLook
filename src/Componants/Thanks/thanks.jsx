@@ -1,7 +1,7 @@
 import './thanks.css';
 import poseSoot from '../../../images/PoseShoot.png';
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
-import DoneSign from '../../../images/Success.lottie';
+import DoneSign from '../../../images/Success.mp4';
 
 function ThanksPannel({ isVisible, onGoBack }) {
   return (
