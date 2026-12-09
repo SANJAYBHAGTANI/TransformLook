@@ -1,5 +1,13 @@
 import './gallary.css';
 
+import havyBride from '../../../images/havyBride.jpg';
+import havycouple from '../../../images/havycouple.jpg';
+import havyGroom from '../../../images/havyGroom.jpg';
+import havystyle from '../../../images/havystyle.jpg';
+import havyshave from '../../../images/havyshave.jpg';
+import havyStright from '../../../images/havyStright.jpg';
+
+
 function Gallery() {
   return (
     <section className="gallerySection" id="Gallaryy">
@@ -20,27 +28,27 @@ function Gallery() {
 
         <div className="galleryGridRow">
           <div className="galleryCard">
-            <img src="/images/havyBride.jpg" alt="Wavy Hair Styling" />
+            <img src={havyBride} alt="Wavy Hair Styling" />
           </div>
 
           <div className="galleryCard">
-            <img src="/images/havycouple.jpg" alt="Bridal Makeup Look" />
+            <img src={havycouple} alt="Bridal Makeup Look" />
           </div>
 
           <div className="galleryCard">
-            <img src="/images/havyGroom.jpg" alt="Sleek Straight Hair" />
+            <img src={havyGroom} alt="Sleek Straight Hair" />
           </div>
 
           <div className="galleryCard">
-            <img src="/images/havystyle.jpg" alt="Blonde Waves" />
+            <img src={havystyle} alt="Blonde Waves" />
           </div>
 
           <div className="galleryCard">
-            <img src="/images/havyshave.jpg" alt="Glam Makeup" />
+            <img src={havyshave} alt="Glam Makeup" />
           </div>
 
           <div className="galleryCard">
-            <img src="/images/havyStright.jpg" alt="Red Nail Art" />
+            <img src={havyStright} alt="Red Nail Art" />
           </div>
         </div>
       </div>

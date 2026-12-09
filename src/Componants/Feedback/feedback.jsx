@@ -1,4 +1,8 @@
 import './feedback.css';
+import user4 from '../../../images/user4.avif';
+import user2 from '../../../images/user2.avif';
+import user1 from '../../../images/user1.avif';
+
 
 function Testimonials() {
   return (
@@ -24,7 +28,7 @@ function Testimonials() {
             </div>
           </div>
 
-          <img src="./images/user4.avif" alt="Sarah M." className="clientAvatar" />
+          <img src={user4} alt="Sarah M." className="clientAvatar" />
         </div>
 
         <div className="reviewCard">
@@ -40,7 +44,7 @@ function Testimonials() {
             </div>
           </div>
 
-          <img src="./images/user2.avif" alt="Amanda L." className="clientAvatar" />
+          <img src={user2} alt="Amanda L." className="clientAvatar" />
         </div>
 
         <div className="reviewCard">
@@ -56,7 +60,7 @@ function Testimonials() {
             </div>
           </div>
 
-          <img src="./images/user1.avif" alt="Priya S." className="clientAvatar" />
+          <img src={user1} alt="Priya S." className="clientAvatar" />
         </div>
       </div>
     </section>
