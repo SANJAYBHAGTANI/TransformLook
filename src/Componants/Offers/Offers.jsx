@@ -1,4 +1,8 @@
 import './Offers.css';
+import relex3Img from '../../../images/relex3.jpg';
+import relaxImg from '../../../images/relax.jpg';
+import replx2Img from '../../../images/replx2.jpg';
+
 
 function AboutOffer({ onClaimOffer }) {
   return (
@@ -43,7 +47,7 @@ function AboutOffer({ onClaimOffer }) {
         {/* LEFT GALLERY */}
         <div className="galleryGrid">
           <div className="galleryMain">
-            <img src="/images/relex3.jpg" alt="Bellaura Beauty Salon" />
+            <img src={relex3Img} alt="Bellaura Beauty Salon" />
             <div className="relaxBadge">
               <span className="badgeIcon">&#10047;</span>
               <p>Relax<br />Refresh<br />Rejuvenate</p>
@@ -52,10 +56,10 @@ function AboutOffer({ onClaimOffer }) {
 
           <div className="gallerySide">
             <div className="sidePhoto">
-              <img src="/images/relax.jpg" alt="Skin Care Treatment" />
+              <img src={relaxImg} alt="Skin Care Treat" />
             </div>
             <div className="sidePhoto">
-              <img src="/images/replx2.jpg" alt="Hair Styling" />
+              <img src={replx2Img} alt="Hair Styling" />
             </div>
           </div>
         </div>
